@@ -422,22 +422,16 @@ The 30 MB figure is a **future target**, not a result already achieved. Actual m
 - Windows 10/11, Linux, or macOS.
 - On Windows with the MSVC toolchain: Microsoft C++ Build Tools and a Windows SDK.
 - Git.
-- Python 3 is used only by the source-bundle preparation helper in this repository.
 
 Install Rust using [rustup](https://rustup.rs/).
 
-### Clone and prepare the source
+### Clone the source
 
-The project source package is preserved in `KOTODAMA-source.zip`. Expand the tracked source files into the working tree:
+Clone the repository and build the application directly from the tracked Rust source tree:
 
-```bash
-git clone https://github.com/raynottt/kotodama.git
-cd kotodama
-
-python scripts/prepare_source.py
-```
-
-The helper extracts the project manifest, lockfile, Rust source files, and bundled page-turn audio. It does not overwrite this README or repository documentation.
+    git clone https://github.com/raynottt/kotodama.git
+    cd kotodama
+    cargo build --release
 
 ### Format, check, test, and run
 
