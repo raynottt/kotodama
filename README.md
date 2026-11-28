@@ -39,6 +39,7 @@
 - [Build from source](#build-from-source)
 - [Controls](#controls)
 - [Contributing and security](#contributing-and-security)
+- [Development tools and AI assistance](#development-tools-and-ai-assistance)
 - [License](#license)
 
 ---
@@ -497,6 +498,14 @@ Contributions, reproducible bug reports, and thoughtful feature suggestions are 
 - Use the repository's issue templates for [bug reports](https://github.com/raynottt/kotodama/issues/new/choose) and feature requests.
 - Read [SECURITY.md](SECURITY.md) before reporting a vulnerability. Please do not post exploit details in public issues.
 - See [SUPPORT.md](SUPPORT.md) for help and troubleshooting.
+
+## Development tools and AI assistance
+
+KOTODAMA is developed with assistance from **Antigravity** and **OpenAI Codex**. These tools are used as part of the development workflow and may assist with implementation, refactoring, debugging, testing, and documentation.
+
+**Some code and documentation in this repository may be AI-generated or AI-assisted.** Codex is also used to prepare and create commits for the repository.
+
+AI assistance does not replace review, testing, or responsibility for the code. Tool-assisted changes should be validated like any other contribution.
 
 ## License
 
