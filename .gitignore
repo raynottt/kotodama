@@ -1,0 +1,8 @@
+/target/
+.DS_Store
+Thumbs.db
+*.log
+*.swp
+*.swo
+.idea/
+.vscode/

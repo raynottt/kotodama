@@ -1,0 +1,50 @@
+name: Bug report
+description: Report a reproducible problem with KOTODAMA.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Remove private reading data, archive names, usernames, local paths,
+        credentials, and other personal information before submitting.
+  - type: input
+    id: version
+    attributes:
+      label: KOTODAMA version or commit
+      placeholder: "0.3.9"
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating system and version
+      placeholder: "Windows 11 / Ubuntu 24.04 / macOS ..."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Give the smallest sequence that reproduces the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or screenshots
+      description: Redact private data before attaching files.
+    validations:
+      required: false
