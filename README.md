@@ -10,10 +10,23 @@
 
 <br/>
 
-[![Edition](https://img.shields.io/badge/Edition-2024-informational?style=for-the-badge)](https://doc.rust-lang.org/edition-guide/rust-2024/)
-[![UI](https://img.shields.io/badge/UI-egui%200.37-6655aa?style=for-the-badge)](https://github.com/emilk/egui)
-[![Platform](https://img.shields.io/badge/Desktop-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey?style=for-the-badge)](#platform-support)
-[![Status](https://img.shields.io/badge/Status-Active%20Development-c05248?style=for-the-badge)](#project-status)
+<p align="center">
+  <img src="docs/badges/rust.svg" alt="Rust 1.95 and 2024 edition" width="120" height="32" />
+  <img src="docs/badges/egui.svg" alt="egui 0.37" width="112" height="32" />
+  <img src="docs/badges/desktop.svg" alt="Desktop platform targets" width="140" height="32" />
+  <img src="docs/badges/wgpu.svg" alt="WGPU default renderer" width="132" height="32" />
+</p>
+<p align="center">
+  <img src="docs/badges/formats.svg" alt="CBZ, ZIP and image folders" width="160" height="32" />
+  <img src="docs/badges/local.svg" alt="Local first" width="116" height="32" />
+  <img src="docs/badges/languages.svg" alt="Russian and English" width="86" height="32" />
+  <img src="docs/badges/webview.svg" alt="No WebView" width="122" height="32" />
+</p>
+<p align="center">
+  <img src="docs/badges/version.svg" alt="Version 0.3.9" width="86" height="32" />
+  <img src="docs/badges/mit.svg" alt="MIT License" width="116" height="32" />
+  <img src="docs/badges/development.svg" alt="Active development" width="168" height="32" />
+</p>
 
 **Japanese editorial design · Local-first · No WebView**
 
@@ -40,6 +53,10 @@
 - [Controls](#controls)
 - [Contributing and security](#contributing-and-security)
 - [Development tools and AI assistance](#development-tools-and-ai-assistance)
+- [Accessibility](ACCESSIBILITY.md)
+- [AI assistance disclosure](AI_DISCLOSURE.md)
+- [Third-party notices](THIRD_PARTY_NOTICES.md)
+- [Changelog](CHANGELOG.md)
 - [License](#license)
 
 ---
@@ -492,6 +509,7 @@ Contributions, reproducible bug reports, and thoughtful feature suggestions are 
 - Use the repository's issue templates for [bug reports](https://github.com/raynottt/kotodama/issues/new/choose) and feature requests.
 - Read [SECURITY.md](SECURITY.md) before reporting a vulnerability. Please do not post exploit details in public issues.
 - See [SUPPORT.md](SUPPORT.md) for help and troubleshooting.
+- See [ACCESSIBILITY.md](ACCESSIBILITY.md) for the current accessibility notes and feedback process.
 
 ## Development tools and AI assistance
 
@@ -499,13 +517,13 @@ KOTODAMA is developed with assistance from **Antigravity** and **OpenAI Codex**.
 
 **Some code and documentation in this repository may be AI-generated or AI-assisted.** Codex is also used to prepare and create commits for the repository.
 
-AI assistance does not replace review, testing, or responsibility for the code. Tool-assisted changes should be validated like any other contribution.
+AI assistance does not replace review, testing, or responsibility for the code. Tool-assisted changes should be validated like any other contribution. See [AI_DISCLOSURE.md](AI_DISCLOSURE.md) for the project's AI-assistance disclosure.
 
 ## License
 
 KOTODAMA source code is distributed under the **MIT License**. See [LICENSE](LICENSE) for the full text.
 
-Third-party libraries, fonts, artwork, and audio assets may have separate terms. The MIT licence for the code should not be assumed to cover bundled media; see [ASSETS.md](ASSETS.md) before redistributing those files.
+Third-party libraries, fonts, artwork, and audio assets may have separate terms. The MIT licence for the code should not be assumed to cover bundled media; see [ASSETS.md](ASSETS.md) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) before redistributing those files.
 
 ---
 
