@@ -3,6 +3,11 @@ name: CI
 on:
   push:
     branches: [main]
+    paths:
+      - 'Cargo.toml'
+      - 'Cargo.lock'
+      - 'src/**'
+      - 'assets/**'
   pull_request:
   workflow_dispatch:
 
@@ -39,9 +44,6 @@ jobs:
         run: |
           rustup toolchain install stable --profile minimal --component rustfmt
           rustup default stable
-
-      - name: Prepare source tree
-        run: python scripts/prepare_source.py
 
       - name: Check formatting
         run: cargo fmt --all -- --check
