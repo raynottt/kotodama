@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# KOTODAMA — 言霊
+# KOTODAMA (言霊)
 
 ### Every story has a soul.
 
