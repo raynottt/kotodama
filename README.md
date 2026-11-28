@@ -10,7 +10,6 @@
 
 <br/>
 
-[![Rust](https://img.shields.io/badge/Rust-99.1%25-orange?style=for-the-badge&logo=rust&logoColor=white)](https://www.rust-lang.org/)
 [![Edition](https://img.shields.io/badge/Edition-2024-informational?style=for-the-badge)](https://doc.rust-lang.org/edition-guide/rust-2024/)
 [![UI](https://img.shields.io/badge/UI-egui%200.37-6655aa?style=for-the-badge)](https://github.com/emilk/egui)
 [![Platform](https://img.shields.io/badge/Desktop-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey?style=for-the-badge)](#platform-support)
@@ -173,15 +172,7 @@ The quality pipeline needs validation against real manga scans: high-frequency s
 
 ### Rust-first by design
 
-<div align="center">
-
-# 99.1% Rust
-
-**Rust is the primary implementation language across the application.**
-
-</div>
-
-The repository is reported as **99.1% Rust**. KOTODAMA avoids Python, Electron, and WebView-based application layers. Small non-Rust assets or build resources do not change the Rust-first architecture.
+KOTODAMA is built primarily in Rust, with a native desktop interface and no Electron or WebView application layer. Small supporting assets and build resources sit alongside the Rust application code.
 
 ### Current technology stack
 
